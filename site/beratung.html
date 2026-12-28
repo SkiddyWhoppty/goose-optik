@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="de">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Goose Optik</title>
+		<link rel="stylesheet" href="../css/normalize.css" />
+		<link rel="stylesheet" href="../css/style.css" />
+	</head>
+	<body>
+		<header>
+			<a href="../index.html"
+				><img src="../img/logo.png" alt="Goose Optik" class="logo"
+			/></a>
+			<nav>
+				<input type="checkbox" id="toggle_button" />
+				<label for="toggle_button" class="toggle_button">
+					<span class="bar"></span>
+					<span class="bar"></span>
+					<span class="bar"></span>
+				</label>
+				<ul>
+					<li><a href="../index.html">Home</a></li>
+					<li><a href="#">Goose Optik</a></li>
+					<li><a href="./beratung.html">Beratung buchen</a></li>
+					<li><a href="./staerken.html">Unsere Stärken</a></li>
+					<li class="expandable_li">
+						<input type="checkbox" id="products_checkbox" />
+						<label for="products_checkbox">Produkte</label>
+						<ul class="dropdown">
+							<li>
+								<a href="./solset-10.html">Soleset Tree 10</a>
+							</li>
+							<li><a href="#">Monset 10</a></li>
+							<li><a href="#">Monset 20</a></li>
+							<li><a href="./produkte.html">Mehr</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>
+		</header>
+		<section class="home home-product">
+			<article>
+				<div>
+					<h1>Beratung buchen</h1>
+					<p>
+						Sie suchen eine Brille für sich oder Ihr Kind. Buchen
+						Sie hier die individuelle Beratung in einer unserer
+						Separees. So können Sie ungestört und in Ruhe Ihre neue
+						Brille ausprobieren.
+					</p>
+				</div>
+				<img src="../img/beratung.jpg" alt="Ladenfront" />
+			</article>
+		</section>
+		<div class="form-container">
+			<form class="contact-form" action="#" method="get">
+				<div class="form-section">
+					<p class="section-title">Ich suche</p>
+					<div class="checkbox-grid">
+						<div class="checkbox-row">
+							<div class="checkbox-item">
+								<input
+									type="checkbox"
+									id="kinderbrille"
+									name="brille_typ[]"
+									value="kinderbrille"
+								/>
+								<label for="kinderbrille"
+									>Kinderbrille
+									<span class="icon kid-dark icon-form"></span
+								></label>
+							</div>
+							<div class="checkbox-item">
+								<input
+									type="checkbox"
+									id="damenbrille"
+									name="brille_typ[]"
+									value="damenbrille"
+								/>
+								<label for="damenbrille"
+									>Damenbrille
+									<span
+										class="icon woman-dark icon-form"
+									></span
+								></label>
+							</div>
+							<div class="checkbox-item">
+								<input
+									type="checkbox"
+									id="herrenbrille"
+									name="brille_typ[]"
+									value="herrenbrille"
+								/>
+								<label for="herrenbrille"
+									>Herrenbrille
+									<span class="icon man-dark icon-form"></span
+								></label>
+							</div>
+						</div>
+						<div class="checkbox-row second-row">
+							<div class="checkbox-item">
+								<input
+									type="checkbox"
+									id="freizeitbrillen"
+									name="brille_typ[]"
+									value="freizeitbrillen"
+								/>
+								<label for="freizeitbrillen"
+									>Freizeitbrillen</label
+								>
+							</div>
+							<div class="checkbox-item">
+								<input
+									type="checkbox"
+									id="bildschirmbrillen"
+									name="brille_typ[]"
+									value="bildschirmbrillen"
+								/>
+								<label for="bildschirmbrillen"
+									>Bildschirmbrillen</label
+								>
+							</div>
+							<div class="checkbox-item">
+								<input
+									type="checkbox"
+									id="sonnenbrillen"
+									name="brille_typ[]"
+									value="sonnenbrillen"
+								/>
+								<label for="sonnenbrillen">Sonnenbrillen</label>
+							</div>
+							<div class="checkbox-item">
+								<input
+									type="checkbox"
+									id="kontaktlinsen"
+									name="brille_typ[]"
+									value="kontaktlinsen"
+								/>
+								<label for="kontaktlinsen">Kontaktlinsen</label>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="form-section">
+					<div class="section-title">
+						Ich kann zu folgenden Terminen
+					</div>
+					<div class="form-group">
+						<textarea
+							id="termine"
+							name="termine"
+							placeholder="Bitte geben Sie Ihre verfügbaren Termine an..."
+							rows="4"
+						></textarea>
+					</div>
+				</div>
+
+				<div class="form-section">
+					<div class="section-title">
+						Ich möchte kontaktiert werden
+					</div>
+					<div class="contact-methods">
+						<div class="contact-method">
+							<input
+								type="checkbox"
+								id="per_mail"
+								name="kontakt_methode[]"
+								value="per_mail"
+							/>
+							<label for="per_mail">per Mail</label>
+							<input
+								type="email"
+								id="email"
+								name="email"
+								placeholder="ihre.email@beispiel.de"
+								disabled
+							/>
+						</div>
+						<div class="contact-method">
+							<input
+								type="checkbox"
+								id="per_telefon"
+								name="kontakt_methode[]"
+								value="per_telefon"
+							/>
+							<label for="per_telefon">per Telefon</label>
+							<input
+								type="tel"
+								id="telefon"
+								name="telefon"
+								placeholder="0123 456789"
+								disabled
+							/>
+						</div>
+					</div>
+					<div class="form-buttons">
+						<div class="justify-end">
+							<button type="submit" class="button-dark">
+								<span
+									><a href="#" onclick="return false;"
+										>Senden</a
+									></span
+								>
+							</button>
+							<button type="button" class="button-light">
+								<span
+									><a href="#" onclick="return false;"
+										>Abbrechen</a
+									></span
+								>
+							</button>
+						</div>
+					</div>
+				</div>
+			</form>
+		</div>
+		<footer>
+			<div class="footer-container">
+				<div class="footer-section">
+					<h3>Kontakt</h3>
+					<p>Goose Optik</p>
+					<p>Musterstraße 12</p>
+					<p>21502 Geesthacht</p>
+					<p><a href="tel:04152 123456">Tel: 04152 123456</a></p>
+					<p>
+						<a href="mailto:info@gooseoptik.de"
+							>E-Mail: info@gooseoptik.de</a
+						>
+					</p>
+				</div>
+
+				<div class="footer-section">
+					<h3>Navigation</h3>
+					<a href="../index.html">Startseite</a>
+					<a href="./staerken.html">Unsere Stärken</a>
+					<a href="./produkte.html">Produkte</a>
+					<a href="./beratung.html">Beratung buchen</a>
+					<a href="#">Impressum</a>
+					<a href="#">Datenschutz</a>
+				</div>
+
+				<div class="footer-section">
+					<h3>Social Media</h3>
+					<a href="https://www.instagram.com/" target="_blank"
+						>Instagram</a
+					>
+				</div>
+			</div>
+            <script src="../js/form.js"></script>
+			<p class="footer-copyright">
+				© 2025 Goose Optik – Alle Rechte vorbehalten.
+			</p>
+		</footer>
+	</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Goose Optik</title>
+		<link rel="stylesheet" href="./css/normalize.css" />
+		<link rel="stylesheet" href="./css/style.css" />
+	</head>
+	<body>
+		<header>
+			<a href="./index.html"
+				><img src="./img/logo.png" alt="Goose Optik" class="logo"
+			/></a>
+			<nav>
+				<input type="checkbox" id="toggle_button" />
+				<label for="toggle_button" class="toggle_button">
+					<span class="bar"></span>
+					<span class="bar"></span>
+					<span class="bar"></span>
+				</label>
+				<ul>
+					<li><a href="./index.html">Home</a></li>
+					<li><a href="#">Goose Optik</a></li>
+					<li><a href="./site/beratung.html">Beratung buchen</a></li>
+					<li><a href="./site/staerken.html">Unsere Stärken</a></li>
+					<li class="expandable_li">
+						<input type="checkbox" id="products_checkbox" />
+						<label for="products_checkbox">Produkte</label>
+						<ul class="dropdown">
+							<li>
+								<a href="./site/solset-10.html"
+									>Soleset Tree 10</a
+								>
+							</li>
+							<li><a href="#">Monset 10</a></li>
+							<li><a href="#">Monset 20</a></li>
+							<li><a href="./site/produkte.html">Mehr</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<section class="home home-product">
+				<article>
+					<div>
+						<h1>Willkommen bei Goose Optik</h1>
+						<p>
+							Seit 75 Jahren sind wir für Sie da. Ab jetzt im
+							neuen Gewand, online und vor Ort, mit all unseren
+							Stärken. Buchen Sie gleich einen persönlichen
+							Beratungstermin und lernen Sie unsere große
+							Modellpalette kennen.
+						</p>
+						<button class="button-light">
+							<span
+								><a href="./site/beratung.html"
+									>Beratung Buchen</a
+								></span
+							>
+						</button>
+					</div>
+					<img src="./img/laden.jpg" alt="Ladenfront" />
+				</article>
+			</section>
+		</main>
+		<footer>
+			<div class="footer-container">
+				<div class="footer-section">
+					<h3>Kontakt</h3>
+					<p>Goose Optik</p>
+					<p>Musterstraße 12</p>
+					<p>21502 Geesthacht</p>
+					<p><a href="tel:04152 123456">Tel: 04152 123456</a></p>
+					<p>
+						<a href="mailto:info@gooseoptik.de"
+							>E-Mail: info@gooseoptik.de</a
+						>
+					</p>
+				</div>
+
+				<div class="footer-section">
+					<h3>Navigation</h3>
+					<a href="./index.html">Startseite</a>
+					<a href="./site/staerken.html">Unsere Stärken</a>
+					<a href="./site/produkte.html">Produkte</a>
+					<a href="./site/beratung.html">Beratung buchen</a>
+					<a href="#">Impressum</a>
+					<a href="#">Datenschutz</a>
+				</div>
+
+				<div class="footer-section">
+					<h3>Social Media</h3>
+					<a href="https://www.instagram.com/" target="_blank"
+						>Instagram</a
+					>
+				</div>
+			</div>
+
+			<p class="footer-copyright">
+				© 2025 Goose Optik – Alle Rechte vorbehalten.
+			</p>
+		</footer>
+	</body>
+</html>
