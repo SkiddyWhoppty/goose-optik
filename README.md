@@ -1,8 +1,10 @@
 # Goose Optik
 
-Brand and website for a fictional optician, made as a school project in screen design.
+Brand and website for a fictional optician, made as my final project at BS17, Hamburg's vocational school for media and communication.
 
-![Home page](docs/home.jpg)
+![Home page on a desktop and the products on a phone](docs/home.jpg)
+
+![Products page](docs/products.jpg)
 
 ## Idea
 
