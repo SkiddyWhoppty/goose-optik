@@ -27,7 +27,6 @@ python -m http.server
 ## Credits
 
 - **Ruben Greite:** concept, logo, icons, design and website
-- **[@Kian738](https://github.com/Kian738):** contributions to the booking form, footer and responsive CSS
 - Navigation based on [this tutorial](https://www.youtube.com/watch?v=QrTG4iu8cUk), button animation from [Codrops](https://github.com/codrops/ButtonHoverStyles/)
 - Some of the copy and a navigation fix were made with AI assistance
 - Product photos from [Unsplash](https://unsplash.com); other photos were replaced with patterns made from the icon set
